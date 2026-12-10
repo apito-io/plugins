@@ -20,13 +20,13 @@
     "console.settings"
   ],
   "engine_semver": ">=2.4.0",
-  "plugin_version": "0.1.1",
+  "plugin_version": "0.1.2",
   "trust": "official",
   "status": "available",
   "documentation_url": "/docs/platform/plugins/",
   "runtime": {
     "id": "hc-eps-payment-plugin",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "binary_path": "hc-eps-payment-plugin",
     "capabilities": [
       "project.graphql",
@@ -79,44 +79,44 @@
     {
       "os": "darwin",
       "arch": "amd64",
-      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.1/hc-eps-payment-plugin-v0.1.1-darwin-amd64.zip",
-      "size": 5294420,
-      "sha256": "756e919e1cf64e059d10f52945bafa169f16693dec1d42136c191329aa34fe02"
+      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.2/hc-eps-payment-plugin-v0.1.2-darwin-amd64.zip",
+      "size": 5295620,
+      "sha256": "2f8a3df8622425d80b9880c35a9aba0e2e3740b844a18d9189ce4f94b0a07f04"
     },
     {
       "os": "darwin",
       "arch": "arm64",
-      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.1/hc-eps-payment-plugin-v0.1.1-darwin-arm64.zip",
-      "size": 4909021,
-      "sha256": "58d07a3beb549e48fe90b77b52f76d511bd5564e900af1aff56654db419446e0"
+      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.2/hc-eps-payment-plugin-v0.1.2-darwin-arm64.zip",
+      "size": 4910816,
+      "sha256": "da43a0a375c9c7b971261a1ba4c0e845eaadea90e476401e583f7bfd7e02686c"
     },
     {
       "os": "linux",
       "arch": "amd64",
-      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.1/hc-eps-payment-plugin-v0.1.1-linux-amd64.zip",
-      "size": 5177467,
-      "sha256": "70210ee4d0b831c867897d65c9e72329f0a6f212e69fcca74f9b1b6f95684bcf"
+      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.2/hc-eps-payment-plugin-v0.1.2-linux-amd64.zip",
+      "size": 5179929,
+      "sha256": "bbdf2a69f0a335077d578907ed6370edf06244bd54e16990fc5569d14bd3e8d0"
     },
     {
       "os": "linux",
       "arch": "arm64",
-      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.1/hc-eps-payment-plugin-v0.1.1-linux-arm64.zip",
-      "size": 4694679,
-      "sha256": "cd3107af743ff4f8cf10f483fdad21862fa04e7839f776ab50c29945410fe5f3"
+      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.2/hc-eps-payment-plugin-v0.1.2-linux-arm64.zip",
+      "size": 4696851,
+      "sha256": "5c6fbcda0563ffcb61a65731560145f95b8c531c285053284647ca2e4b9c1529"
     },
     {
       "os": "windows",
       "arch": "amd64",
-      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.1/hc-eps-payment-plugin-v0.1.1-windows-amd64.zip",
-      "size": 5321715,
-      "sha256": "de8590c11dd6d6db91cb2ecc6f8ce64e456aeff2fc428253831cfe50bfd020c3"
+      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.2/hc-eps-payment-plugin-v0.1.2-windows-amd64.zip",
+      "size": 5325197,
+      "sha256": "fb2be103d655b49ba77d3f54c644da4d10f1ac9836ed98f08ff8af07acda55c7"
     },
     {
       "os": "windows",
       "arch": "arm64",
-      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.1/hc-eps-payment-plugin-v0.1.1-windows-arm64.zip",
-      "size": 4764926,
-      "sha256": "0744538d855f86742bdb95cfe0c3e18193619274d86cf58b0679cbf8b67e3410"
+      "url": "https://github.com/apito-io/hc-eps-payment-plugin/releases/download/v0.1.2/hc-eps-payment-plugin-v0.1.2-windows-arm64.zip",
+      "size": 4766763,
+      "sha256": "2134c6655694bb312eebd9cdcb4c907ded721ab2a7c8bc1ad38372a60f6e1fa1"
     }
   ],
   "approval": {
