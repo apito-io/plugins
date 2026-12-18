@@ -33,3 +33,6 @@ pnpm-lock.yaml
 debug/
 
 keys/catalog.priv
+
+.memory/
+.knowledge/
