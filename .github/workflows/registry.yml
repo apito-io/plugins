@@ -3,7 +3,7 @@ name: Registry
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [master]
 
 jobs:
   validate:
@@ -61,7 +61,7 @@ jobs:
           PY
 
   sign:
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    if: github.ref == 'refs/heads/master' && github.event_name == 'push'
     needs: validate
     runs-on: ubuntu-latest
     permissions:
